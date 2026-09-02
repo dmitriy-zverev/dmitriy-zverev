@@ -1,16 +1,177 @@
 # Hi, I'm Dmitriy 👋
 
-**Python Backend Developer** focused on building reliable backend services, asynchronous workflows, integrations, and data-intensive applications.
+**Python Backend Developer** focused on building reliable backend services, APIs, integrations, automation tools, and product infrastructure.
 
-I work primarily with **Python, FastAPI, PostgreSQL, SQLAlchemy, Redis, and background processing**. I'm especially interested in backend architecture, database performance, distributed systems, observability, and infrastructure tooling.
+I work primarily with **Python, FastAPI, PostgreSQL, SQLAlchemy, Redis, asynchronous processing, and background workers**.
 
-My day-to-day work includes designing APIs and data models, implementing business logic, optimizing database access, building asynchronous and background workflows, integrating external systems, and improving reliability of existing services.
+My experience includes designing APIs and data models, implementing business logic, integrating external systems, working with asynchronous workflows, optimizing database access, and improving reliability of backend services.
 
-Currently deepening my knowledge of **PostgreSQL internals, asyncio, distributed systems, system design, Linux, networking, and production engineering**.
+I’m available for **freelance, contract, and long-term backend projects**.
 
 ---
 
-## Stack
+## How I Can Help
+
+I can help with:
+
+* **Backend development** — FastAPI / Django services, REST APIs, business logic
+* **API integrations** — third-party services, ERP/1C, email, webhooks and external APIs
+* **Async & background processing** — asyncio, Celery, TaskIQ, RabbitMQ, scheduled jobs
+* **Database work** — PostgreSQL schema design, migrations, query optimization
+* **Existing Python projects** — debugging, refactoring, performance and reliability improvements
+* **Automation** — parsers, data processing, internal tools and backend scripts
+* **Realtime features** — WebSocket updates, task progress and live statuses
+* **Deployment-ready backend** — Docker, configuration, logging, tests and CI/CD
+
+I’m comfortable both joining an existing codebase and building a backend service from scratch.
+
+---
+
+## Selected Products
+
+### Mayak — Website Monitoring & External Infrastructure Control
+
+[**mayakpulse.ru →**](https://mayakpulse.ru)
+
+**Mayak** is a B2B monitoring platform that continuously checks websites, APIs, and public-facing infrastructure from the outside.
+
+The goal is to detect problems before users or clients report them and provide a clear view of the current technical state of a service.
+
+**Core functionality:**
+
+* website and API availability monitoring;
+* periodic HTTP checks;
+* SSL/TLS certificate monitoring and expiration tracking;
+* domain and DNS checks;
+* external infrastructure diagnostics;
+* Telegram alerts;
+* incident-oriented monitoring;
+* public status pages;
+* service health history;
+* scheduled background checks.
+
+The system is designed around asynchronous monitoring workloads and clear separation between the core domain and infrastructure-specific integrations.
+
+**Engineering focus:**
+
+`FastAPI` · `PostgreSQL` · `asyncio` · `HTTP` · `DNS` · `TLS` · `background workers` · `monitoring` · `reliability` · `notifications`
+
+---
+
+### Reppi — Offline-First Workout Tracker
+
+[**reppy.ru →**](https://reppy.ru)
+
+**Reppi** is a mobile-first workout planner and training journal for people who train independently in the gym.
+
+The product is designed to make an active workout as frictionless as possible: the user opens the app, sees the planned session, records results, and continues training without constantly navigating through forms or making unnecessary decisions.
+
+The application also works in unstable network conditions through an **offline-first architecture**.
+
+**Core functionality:**
+
+* workout plans and reusable training programs;
+* exercise catalog;
+* exercise substitutions;
+* active workout sessions;
+* sets, repetitions and working weight tracking;
+* rest and workout timing;
+* RIR / perceived difficulty tracking;
+* workout history;
+* progress by exercise;
+* progress charts;
+* workout preview before starting;
+* local workout drafts;
+* offline mode;
+* queued mutations and synchronization;
+* optimistic UI updates;
+* installable PWA.
+
+The backend is implemented as a **modular monolith**, while offline synchronization is built around local state, queued mutations, deduplication, and incremental synchronization with the server.
+
+**Stack:**
+
+`FastAPI` · `SQLAlchemy` · `PostgreSQL` · `React` · `TypeScript` · `React Query` · `IndexedDB` · `PWA`
+
+**Engineering focus:**
+
+`offline-first architecture` · `synchronization` · `API design` · `domain modeling` · `optimistic updates` · `product backend development`
+
+---
+
+### RECALL.EXE — Developer Knowledge & Interview Training
+
+[**recall.dvzverev.ru →**](https://recall.dvzverev.ru)
+
+**RECALL.EXE** is a developer-focused knowledge retention and technical interview training system.
+
+Instead of being another general-purpose note-taking app, Recall turns technical knowledge into a continuous active learning loop:
+
+```text
+LEARN
+  ↓
+CAPTURE
+  ↓
+QUESTION
+  ↓
+RECALL
+  ↓
+REVIEW
+  ↓
+ANALYZE
+  ↓
+REPEAT
+```
+
+Users create concise technical notes, attach recall questions to them, retrieve answers from memory, and let the system decide what should be repeated next.
+
+**Core functionality:**
+
+* Markdown-based technical knowledge base;
+* hierarchical topics;
+* linked notes and backlinks;
+* recall questions attached to notes;
+* active recall sessions;
+* spaced repetition;
+* FSRS-based scheduling;
+* daily review planning;
+* review backlog redistribution;
+* weak-area detection;
+* technical interview sessions;
+* mistake tracking;
+* keyboard-first navigation;
+* global command palette;
+* retro developer-oriented interface.
+
+One of the central backend problems is **review load balancing**.
+
+The spaced-repetition algorithm determines an ideal date for each review:
+
+```text
+ideal_due_at
+```
+
+while an additional planning layer determines when the review should actually appear in the user's daily workload:
+
+```text
+planned_due_at
+```
+
+This allows the system to smooth review spikes across several days while keeping weak and critically overdue knowledge prioritized.
+
+Recall also distinguishes between newly created questions and questions already introduced into the learning cycle, preventing a large batch of newly written material from immediately creating an unmanageable review queue.
+
+**Stack:**
+
+`Python` · `FastAPI` · `PostgreSQL` · `SQLAlchemy` · `Pydantic` · `FSRS` · `React` · `TypeScript`
+
+**Engineering focus:**
+
+`scheduling algorithms` · `load balancing` · `domain logic` · `spaced repetition` · `PostgreSQL` · `testing` · `system design`
+
+---
+
+## Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white" alt="Python">
@@ -25,172 +186,107 @@ Currently deepening my knowledge of **PostgreSQL internals, asyncio, distributed
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white" alt="Pytest">
 </p>
 
-**Backend:** Python, FastAPI, Django/DRF, Pydantic, SQLAlchemy, Alembic
-**Data:** PostgreSQL, MySQL, Redis, SQL
-**Async & Messaging:** asyncio, Celery, TaskIQ, RabbitMQ, background workers
-**Interfaces:** REST API, WebSocket, SMTP/IMAP, OData, external APIs
-**Engineering:** Docker, Linux, Git, CI/CD, testing, logging, observability
+### Backend
+
+`Python` · `FastAPI` · `Django` · `Django REST Framework` · `Pydantic` · `SQLAlchemy` · `Alembic`
+
+### Data
+
+`PostgreSQL` · `MySQL` · `Redis` · `SQL`
+
+### Async & Messaging
+
+`asyncio` · `Celery` · `TaskIQ` · `RabbitMQ` · `background workers`
+
+### APIs & Integrations
+
+`REST API` · `WebSocket` · `OData` · `SMTP/IMAP` · `webhooks` · `external APIs`
+
+### Engineering
+
+`Docker` · `Linux` · `Git` · `CI/CD` · `pytest` · `logging` · `metrics` · `observability`
 
 ---
 
-## What I work with
+## What I Work With
 
 ### Backend Engineering
 
 * REST API design and implementation
 * asynchronous Python and I/O-bound workloads
-* background jobs and worker-based processing
-* WebSocket and realtime updates
-* external service integrations
-* authentication, validation, error handling
-* idempotency, retries, timeouts, and failure handling
-
-### Databases
-
-* PostgreSQL and relational data modeling
-* SQLAlchemy 2 / async SQLAlchemy
-* transactions and isolation levels
-* indexes and query optimization
-* `EXPLAIN ANALYZE`
-* migrations with Alembic
-* connection pooling
-* N+1 detection and ORM performance
-
-### Architecture & Reliability
-
-* modular backend architecture
-* service and application layers
-* transactional boundaries
 * background processing
-* caching
-* messaging
+* external service integrations
+* WebSocket and realtime updates
+* authentication and authorization
+* validation and error handling
+* retries and timeouts
+* idempotent operations
+
+### PostgreSQL & Data
+
+* relational data modeling
+* SQLAlchemy 2 / AsyncSession
+* transactions
+* isolation levels
+* MVCC
+* indexing
+* query optimization
+* `EXPLAIN ANALYZE`
+* migrations
+* connection pooling
+* ORM performance
+* N+1 detection
+
+### Reliability
+
 * graceful shutdown
+* background job reliability
+* retry strategies
+* failure handling
 * structured logging
+* health checks
 * metrics and tracing
-* distributed-system fundamentals
+* external service degradation
 
 ---
 
-## Selected Projects
+## Good Fit For
 
-### [Deribit Crypto Client](https://github.com/dmitriy-zverev/crypto-client)
+I’m especially interested in projects involving:
 
-Backend service that periodically collects index prices from Deribit and exposes historical data through a **FastAPI REST API**.
-
-Focus areas:
-
-* FastAPI
-* asynchronous I/O
-* background data collection
-* API design
-* persistent storage
-
----
-
-### [Contacts Parser](https://github.com/dmitriy-zverev/contacts-parser)
-
-Service for crawling websites and extracting structured contact information such as email addresses and Russian phone numbers.
-
-Focus areas:
-
-* network I/O
-* parsing
-* concurrency
-* validation
-* error handling
-* structured results
+* SaaS products;
+* backend-heavy MVPs;
+* internal business systems;
+* API integrations;
+* automation;
+* data processing;
+* PostgreSQL-heavy applications;
+* asynchronous workloads;
+* background processing;
+* monitoring and infrastructure tooling;
+* extending or modernizing an existing Python backend.
 
 ---
 
-### [CodeWhisperer](https://github.com/dmitriy-zverev/code-ai-agent)
+## What You Can Expect
 
-Experimental Python coding agent inspired by terminal-first developer assistants.
-
-The project explores:
-
-* agent architecture
-* tool execution
-* context management
-* filesystem interaction
-* CLI interfaces
-* LLM integration
+* clear communication about scope and progress;
+* readable and maintainable code;
+* pragmatic architecture without unnecessary complexity;
+* attention to failure scenarios and edge cases;
+* tests around important backend behavior;
+* Git-based development;
+* documented setup and deployment;
+* realistic technical trade-offs instead of overengineering.
 
 ---
 
-### [Analytics Bot](https://github.com/dmitriy-zverev/analytics-bot)
+## Let's Work Together
 
-Telegram bot that answers analytical questions about video data using natural-language queries.
+Have a backend task, integration, automation idea, or an existing Python project that needs improvement?
 
-Focus areas:
-
-* backend integrations
-* data processing
-* Telegram API
-* LLM-based workflows
-
----
-
-## Earlier Projects
-
-### [Foodgram](https://github.com/dmitriy-zverev/foodgram)
-
-Full-stack recipe platform built with Django REST Framework, PostgreSQL, Docker, and CI/CD.
-
-### [YaMDb API](https://github.com/dmitriy-zverev/yamdb)
-
-REST API for reviews and ratings built with Django REST Framework.
-
-These projects are part of my earlier backend development work and reflect my progression toward larger and more infrastructure-oriented systems.
-
----
-
-## Currently Exploring
-
-```text
-PostgreSQL internals
-├── MVCC & isolation
-├── query planning
-├── indexes
-└── performance
-
-Python concurrency
-├── asyncio
-├── cancellation
-├── backpressure
-└── worker patterns
-
-Backend systems
-├── distributed systems
-├── messaging
-├── idempotency
-├── observability
-└── system design
-
-Infrastructure
-├── Linux
-├── networking
-├── Docker
-└── production reliability
-```
-
----
-
-## Engineering Principles
-
-I prefer:
-
-* simple solutions before distributed ones;
-* explicit transaction boundaries;
-* measured optimization instead of guessing;
-* boring and reliable infrastructure where possible;
-* readable code over clever abstractions;
-* tests around important behavior rather than coverage for its own sake;
-* understanding failure modes before adding retries.
-
----
-
-## Contact
+Send me a short description of the project, the current stack, and what you need to build or fix.
 
 **Telegram:** [@zverev_dmitry](https://t.me/zverev_dmitry)
 
-Open to **Python Backend Developer / Middle Python Backend Developer** opportunities.
+Available for **freelance, contract, and long-term project work**.
