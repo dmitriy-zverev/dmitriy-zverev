@@ -1,66 +1,196 @@
-## Hi there 👋
+# Hi, I'm Dmitriy 👋
 
-I'm **Dmitriy Zverev**, a backend-focused developer with a strong foundation in **Python, Go, and C**.  
-I enjoy building **web servers, CI/CD pipelines, and CLI utilities**, and recently I’ve been working on projects that use **Kubernetes, PostgreSQL, RabbitMQ, GitHub Actions, and AWS/GCP cloud services**.  
+**Python Backend Developer** focused on building reliable backend services, asynchronous workflows, integrations, and data-intensive applications.
 
-I’m looking for my first role in **backend web development**, ideally writing Python or Go in a team where I can contribute quickly and grow. If you’re hiring, let’s chat.  
+I work primarily with **Python, FastAPI, PostgreSQL, SQLAlchemy, Redis, and background processing**. I'm especially interested in backend architecture, database performance, distributed systems, observability, and infrastructure tooling.
+
+My day-to-day work includes designing APIs and data models, implementing business logic, optimizing database access, building asynchronous and background workflows, integrating external systems, and improving reliability of existing services.
+
+Currently deepening my knowledge of **PostgreSQL internals, asyncio, distributed systems, system design, Linux, networking, and production engineering**.
+
+---
+
+## Stack
 
 <p align="left">
-  <!-- Core Languages -->
-  <a href="https://www.djangoproject.com/"><img alt="Django" src="https://img.shields.io/badge/Django-5.1+-092E20?logo=django&logoColor=white"></a>
-  <a href="https://www.django-rest-framework.org/"><img alt="Django REST Framework" src="https://img.shields.io/badge/DRF-3.15+-A30000?logo=django&logoColor=white"></a>
-  <a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white"></a>
-  <a href="https://go.dev/"><img alt="Go" src="https://img.shields.io/badge/Go-1.22+-00ADD8?logo=go&logoColor=white"></a>
-  <a href="https://en.cppreference.com/w/c"><img alt="C" src="https://img.shields.io/badge/C-Language-A8B9CC?logo=c&logoColor=white"></a>
-
-  <!-- Databases / Infra -->
-  <a href="https://www.postgresql.org/"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-15+-4169E1?logo=postgresql&logoColor=white"></a>
-  <a href="https://www.rabbitmq.com/"><img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-Messaging-FF6600?logo=rabbitmq&logoColor=white"></a>
-
-  <!-- DevOps / Cloud -->
-  <a href="https://github.com/features/actions"><img alt="GitHub Actions" src="https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white"></a>
-  <a href="https://aws.amazon.com/s3/"><img alt="AWS S3" src="https://img.shields.io/badge/Storage-AWS%20S3-569A31?logo=amazonaws&logoColor=white"></a>
-  <a href="https://aws.amazon.com/cloudfront/"><img alt="CloudFront" src="https://img.shields.io/badge/CDN-AWS%20CloudFront-FF9900?logo=amazonaws&logoColor=white"></a>
-  <a href="https://kubernetes.io/"><img alt="Kubernetes" src="https://img.shields.io/badge/Orchestration-Kubernetes-326CE5?logo=kubernetes&logoColor=white"></a>
-
-  <!-- Environment / Style -->
-  <a href="#"><img alt="Terminal" src="https://img.shields.io/badge/Workflow-Terminal-black?logo=gnu-bash&logoColor=white"></a>
-  <a href="#"><img alt="VSCode" src="https://img.shields.io/badge/Editor-VSCode-007ACC?logo=visual-studio-code&logoColor=white"></a>
-  <a href="#"><img alt="macOS" src="https://img.shields.io/badge/OS-macOS-000000?logo=apple&logoColor=white"></a>
-  <a href="#"><img alt="KISS" src="https://img.shields.io/badge/Philosophy-KISS-ff69b4"></a>
-  <a href="#"><img alt="DRY" src="https://img.shields.io/badge/Philosophy-DRY-blueviolet"></a>
-  <a href="#"><img alt="Clean Architecture" src="https://img.shields.io/badge/Architecture-Clean-brightgreen"></a>
-  <a href="#"><img alt="Coffee" src="https://img.shields.io/badge/Coffee-Driven-6f4e37?logo=buymeacoffee&logoColor=white"></a>
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white" alt="Django">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white" alt="SQLAlchemy">
+  <img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white" alt="Redis">
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white" alt="RabbitMQ">
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white" alt="Pytest">
 </p>
 
----
-
-### Key Projects
-
-- **Backend & Web** \
-  [Deribit Crypto Client](https://github.com/dmitriy-zverev/crypto-client) - A small backend service that periodically fetches index prices from the Deribit exchange and exposes stored data via a **FastAPI** HTTP API. \
-  [Foodgram](https://github.com/dmitriy-zverev/foodgram) - Foodgram is a full-stack web application that allows users to share recipes using **Django REST Framework, Docker, CI/CD**. \
-  [YaMDB API](https://github.com/dmitriy-zverev/yamdb) - YaMDb API is a RESTful API for collecting user reviews about titles (films, books, music) using **Django REST Framework**.
-
-- **CLI Tools & Bots** \
-  [Contacts Parser](https://github.com/dmitriy-zverev/contacts-parser) - A production-ready contacts parser that crawls a site, extracts emails and Russian phone numbers, and returns structured results. \
-  [Analytics Bot](https://github.com/dmitriy-zverev/analytics-bot) - A Telegram bot that answers analytics questions about video data using natural language.
-
-- **AI & Agents**  
-  [CodeWhisperer](https://github.com/dmitriy-zverev/code-ai-agent) — experimental Python **AI code assistant** inspired by Claude Code, exploring agent-based design.  
+**Backend:** Python, FastAPI, Django/DRF, Pydantic, SQLAlchemy, Alembic
+**Data:** PostgreSQL, MySQL, Redis, SQL
+**Async & Messaging:** asyncio, Celery, TaskIQ, RabbitMQ, background workers
+**Interfaces:** REST API, WebSocket, SMTP/IMAP, OData, external APIs
+**Engineering:** Docker, Linux, Git, CI/CD, testing, logging, observability
 
 ---
 
-### Tech Stack
+## What I work with
 
-- **Languages**: Go, Python, C  
-- **Databases & Messaging**: PostgreSQL, RabbitMQ  
-- **DevOps & Cloud**: Docker, Kubernetes, GitHub Actions, AWS S3, AWS CloudFront, GCP  
-- **Environment**: macOS with Linux terminal, VSCode, terminal-first workflow  
-- **Philosophy**: KISS, DRY, Clean Architecture — powered by coffee ☕  
+### Backend Engineering
+
+* REST API design and implementation
+* asynchronous Python and I/O-bound workloads
+* background jobs and worker-based processing
+* WebSocket and realtime updates
+* external service integrations
+* authentication, validation, error handling
+* idempotency, retries, timeouts, and failure handling
+
+### Databases
+
+* PostgreSQL and relational data modeling
+* SQLAlchemy 2 / async SQLAlchemy
+* transactions and isolation levels
+* indexes and query optimization
+* `EXPLAIN ANALYZE`
+* migrations with Alembic
+* connection pooling
+* N+1 detection and ORM performance
+
+### Architecture & Reliability
+
+* modular backend architecture
+* service and application layers
+* transactional boundaries
+* background processing
+* caching
+* messaging
+* graceful shutdown
+* structured logging
+* metrics and tracing
+* distributed-system fundamentals
 
 ---
 
-### Get In Touch  
+## Selected Projects
 
-- Telegram: [@zverev_dmitry](https://t.me/zverev_dmitry)  
+### [Deribit Crypto Client](https://github.com/dmitriy-zverev/crypto-client)
+
+Backend service that periodically collects index prices from Deribit and exposes historical data through a **FastAPI REST API**.
+
+Focus areas:
+
+* FastAPI
+* asynchronous I/O
+* background data collection
+* API design
+* persistent storage
+
+---
+
+### [Contacts Parser](https://github.com/dmitriy-zverev/contacts-parser)
+
+Service for crawling websites and extracting structured contact information such as email addresses and Russian phone numbers.
+
+Focus areas:
+
+* network I/O
+* parsing
+* concurrency
+* validation
+* error handling
+* structured results
+
+---
+
+### [CodeWhisperer](https://github.com/dmitriy-zverev/code-ai-agent)
+
+Experimental Python coding agent inspired by terminal-first developer assistants.
+
+The project explores:
+
+* agent architecture
+* tool execution
+* context management
+* filesystem interaction
+* CLI interfaces
+* LLM integration
+
+---
+
+### [Analytics Bot](https://github.com/dmitriy-zverev/analytics-bot)
+
+Telegram bot that answers analytical questions about video data using natural-language queries.
+
+Focus areas:
+
+* backend integrations
+* data processing
+* Telegram API
+* LLM-based workflows
+
+---
+
+## Earlier Projects
+
+### [Foodgram](https://github.com/dmitriy-zverev/foodgram)
+
+Full-stack recipe platform built with Django REST Framework, PostgreSQL, Docker, and CI/CD.
+
+### [YaMDb API](https://github.com/dmitriy-zverev/yamdb)
+
+REST API for reviews and ratings built with Django REST Framework.
+
+These projects are part of my earlier backend development work and reflect my progression toward larger and more infrastructure-oriented systems.
+
+---
+
+## Currently Exploring
+
+```text
+PostgreSQL internals
+├── MVCC & isolation
+├── query planning
+├── indexes
+└── performance
+
+Python concurrency
+├── asyncio
+├── cancellation
+├── backpressure
+└── worker patterns
+
+Backend systems
+├── distributed systems
+├── messaging
+├── idempotency
+├── observability
+└── system design
+
+Infrastructure
+├── Linux
+├── networking
+├── Docker
+└── production reliability
+```
+
+---
+
+## Engineering Principles
+
+I prefer:
+
+* simple solutions before distributed ones;
+* explicit transaction boundaries;
+* measured optimization instead of guessing;
+* boring and reliable infrastructure where possible;
+* readable code over clever abstractions;
+* tests around important behavior rather than coverage for its own sake;
+* understanding failure modes before adding retries.
+
+---
+
+## Contact
+
+**Telegram:** [@zverev_dmitry](https://t.me/zverev_dmitry)
+
+Open to **Python Backend Developer / Middle Python Backend Developer** opportunities.
